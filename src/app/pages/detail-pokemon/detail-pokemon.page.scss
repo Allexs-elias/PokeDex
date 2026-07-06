@@ -1,0 +1,19 @@
+ion-content {
+  --padding-start: 8px;
+  --padding-end: 8px;
+}
+
+ion-img {
+  width: 180px;
+  height: 180px;
+  margin: 20px auto;
+  object-fit: contain;
+}
+
+ion-card {
+  margin: 10px;
+}
+
+ion-progress-bar {
+  margin-top: 8px;
+}

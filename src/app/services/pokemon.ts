@@ -50,6 +50,15 @@ export class SPokemon {
     return null;
   }
 
+  getPokemon(id: number) {
+    //Se forma una ruta como:
+    //https://pokeapi.co/api/v2/pokemon/:id
+    const ruta = `${this.URL_BASE}/${id}`;
+
+    return CapacitorHttp.get({ url: ruta, params: {} })
+      .then((resp: HttpResponse) => this.processPokemon(resp.data));
+  }
+
   private processPokemon(pokemonData: any): IPokemon {
     const pokemon: IPokemon = {
       id: pokemonData.id,
